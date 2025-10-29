@@ -6,13 +6,13 @@ plugins {
 }
 
 android {
-    namespace = "mx.edu.utng.oic.basedatos"
+    namespace = "com.example.basedatos"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "mx.edu.utng.oic.basedatos"
+        applicationId = "com.example.basedatos"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
